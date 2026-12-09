@@ -80,6 +80,10 @@ Stuck? Click **? How to use** at the top of the program, or rest the mouse on an
 | `cooldowns_running.json` | The cooldowns still running, so they carry on after a restart |
 | `logs\` | What the bot did (for checking problems) |
 
+## 💬 Want something added?
+
+If you want new features or anything added, or any programs made, just hit me up: **SodaDaPimp**. Contact me on Paltalk.
+
 ---
 
 <p align="center">DotEnforcer © 2026 SodaDaPimp</p>

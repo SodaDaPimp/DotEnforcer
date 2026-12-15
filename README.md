@@ -49,7 +49,7 @@ If Windows says *"Windows protected your PC"*, click **More info**, then **Run a
 | `!slap @name` | Bounces them out of the room |
 | `!commands` or `!help` | Lists all the commands in the room. **Anybody** can type this one |
 
-Only people on the Admins list can use the other commands. Part of a name is enough: `!dot @cod` finds *C0D FATHER*. Capitals and look-alikes (0 for O) don't matter. Nobody can dot, slap or put the creator (SodaDaPimp) or the room owner on a cooldown.
+Only people on the Admins list can use the other commands. Part of a name is enough: `!dot @cod` finds *C0D FATHER*. Capitals and look-alikes (0 for O) don't matter.
 
 ## Getting started
 

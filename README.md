@@ -36,6 +36,8 @@ If Windows says *"Windows protected your PC"*, click **More info**, then **Run a
 - Windows 10 or 11
 - The Paltalk app for Windows, signed in with an account that is an admin (or the owner) of the room. The bot uses your account to dot, undot and bounce.
 
+> 💡 **Tip: run it on a second PC.** DotEnforcer works your Paltalk with the mouse, the way you would: it right-clicks people in the room and clicks Restrict or Remove Restrictions. If you're using the same PC at that moment, the mouse jumps for about a second, and a click or some typing of yours can land in the wrong place. On a second PC (or an old laptop) that only runs Paltalk and DotEnforcer, it can work all day without getting in your way.
+
 ## Commands typed in the room
 
 | Command | What it does |

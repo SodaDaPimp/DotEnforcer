@@ -1,111 +1,108 @@
 DotEnforcer  -  Created by SodaDaPimp
 ==============================================
 
-DotEnforcer is a helper for your Paltalk room. Admins type commands in
-the room and the bot dots, undots and bounces people for them.
+DotEnforcer helps run your Paltalk room. Admins type a command in the
+room, and the bot dots, undots or bounces people for them.
 
-Tip: in the program, rest the mouse on any button, tick or box to see
-what it does. Click "? How to use" (top right) for the quick guide.
+Tip: in the program, rest the mouse on anything to see what it does.
+Click "? How to use" (top right) for the quick guide.
 
 
-GETTING STARTED  (do this once)
+START HERE  (do this once)
 ----------------------------------------------
-  1. Open your room in Paltalk first.
-  2. Room: pick your room in the list (click Refresh if it isn't there),
-     then click Connect. The line under it turns green: Connected.
-  3. Admins: click "Get admins from Paltalk" (open the room's Admin
-     Console in Paltalk first, on its Admins tab) - or type a name in the
-     box and click Add admin. Only people on this list can use the
-     commands. SodaDaPimp always can.
+  1. Open your room in Paltalk.
+  2. Pick your room next to "Room" (click Refresh if it isn't there),
+     then click Connect. The line under it turns green.
+  3. Click "Get admins from Paltalk" (top right). Only the people in the
+     Admins list can use the commands. SodaDaPimp always can.
+     (In Paltalk, open the room's Admin Console on its Admins tab first.)
   4. Click Save.
 
-  That's it. Leave DotEnforcer open - it only works while it's connected.
+  Leave DotEnforcer open - it only works while it says Connected.
 
 
 WHAT ADMINS TYPE IN THE ROOM
 ----------------------------------------------
-  !cooldown @name 5        Dots them for 5 minutes, then takes the dot
-                           off by itself. 1 to 1440 minutes (24 hours).
-  !cooldown @name          Uses "Minutes when none are typed".
-  !cooldown remove @name   Ends it early and takes the dot off.
-  !cooldown list           Shows who is on a cooldown and the time left.
+  !cooldown @name 5        Dots them for 5 minutes. The dot comes off by
+                           itself when the time is up (1 to 1440 minutes).
+  !cooldown @name          The same, for "Minutes when none are typed".
+  !cooldown remove @name   Ends it early.
+  !cooldown list           Who is on a cooldown, and the time left.
   !dot @name               Dots somebody.
   !undot @name             Takes somebody's dot off.
   !slap @name              Bounces them out of the room.
+  !commands  (or !help)    Lists all the commands in the room.
+                           ANYBODY can type this one.
 
-  Every command gets an answer in the room. Anyone not on the Admins
-  list is told the command is for admins only.
-  SodaDaPimp and the room owner can never be dotted, slapped or given a
-  cooldown.
+  Part of a name is enough: "!dot @cod" finds C0D FATHER. Capitals and
+  look-alikes (0 for O) don't matter. If two people fit, the bot asks
+  which one. SodaDaPimp and the room owner can never be dotted, slapped
+  or given a cooldown.
 
 
-THE WINDOW, TOP TO BOTTOM
+THE WINDOW
 ----------------------------------------------
-ROOM, REFRESH, CONNECT
-  Room       the Paltalk room for the bot. Only rooms open in Paltalk show.
-  Refresh    looks again for open rooms.
-  Connect    starts the bot. Click again (Disconnect) to stop it.
+LEFT SIDE
+  Room / Refresh / Connect    pick the room and start the bot. Click
+                              Connect again (Disconnect) to stop it.
+  ON A COOLDOWN NOW           who is dotted and the time left. Click one,
+                              then "End the picked one's cooldown".
+  Minutes when none are typed how long "!cooldown @name" lasts.
+  Size                        makes the window bigger or smaller.
+  Save                        saves everything.
+  WHAT THE BOT DID            everything the bot did, newest at the
+                              bottom.
 
-ADMINS
-  The list     only these people can use the commands. Click a name to
-               pick it.
-  Get admins from Paltalk   copies the admins from Paltalk's Admin
-               Console. Only happens when you click it.
-  Remove admin takes the picked name off.
-  Clear all    empties the list (asks first).
-  Add admin    type a name in the box, then click it (or press Enter).
-               Spaces in names are fine, capitals don't matter.
+RIGHT SIDE
+  ADMINS              the only people who can use the commands.
+                      Add admin / Remove / Clear all change the list.
+  NEVER DOTTED        the No-dot list. If anybody dots one of these
+                      people - even an admin - the bot takes the dot
+                      straight off. "Get admins from Paltalk" puts the
+                      room's admins on it.
+  ALWAYS DOTTED       the Dot list. If anybody takes the dot off one of
+                      these people, the bot puts it straight back.
+  (Untick "On" above a list and its names are kept but left alone.)
 
-MINUTES AND TICKS
-  Minutes when none are typed   how long "!cooldown @name" lasts.
-  Tell the room when it's over  posts when a cooldown ends.
-  Bold text in the room         the bot's lines come out in bold.
-  Post "Loaded" on Connect      posts "DotEnforcer Loaded" when it connects.
-  Post "Disconnected"           posts "DotEnforcer Disconnected" when it
-                                stops or is closed.
+  WHAT THE BOT SAYS IN THE ROOM
+    Post NOTHING in the room   tick this and the bot NEVER writes
+                               anything in the room. It still does all
+                               its work: dots, undots, cooldowns, the
+                               lists. What it would have said shows in
+                               "What the bot did".
+    Say "dotted again"         somebody on a cooldown who takes the dot
+                               off gets it straight back; this tells the
+                               room - at most every __ seconds (0 = every
+                               time).
+    Call out people who keep doing it   "that's 5 times... Give it a rest"
+    Say when a cooldown is over
+    Bold letters               untick for plain letters, no emoji.
+    Say "Loaded" / "Disconnected"   when the bot connects / stops.
 
-!SLAP AND !DOT
-  !slap on / !dot on    ticked = admins can use the command.
-  Works on admins       ticked = it can be used on admins too.
-  Tell the room         ticked = the message in the box is posted.
-  The message boxes     what the room is told. {name} = who it's done
-                        to, {admin} = who typed it.
-
-DOT LIST
-  Use the Dot list      ticked = everybody on the list stays dotted. If
-                        anybody takes the dot off - even an admin - it
-                        goes straight back on. Unticked = the list is
-                        kept, but nobody on it is touched.
-  Add to Dot list       type a name in the box, then click it (or Enter).
-  Remove / Clear all    take one name off / empty the list.
-  !undot on somebody on the Dot list is refused.
-
-ON A COOLDOWN NOW
-  Everybody on a cooldown and the time left. Click a name, then
-  "End the picked one's cooldown" to end it and take the dot off.
-
-SIZE, SAVE, ACTIVITY
-  Size       makes the whole window bigger or smaller.
-  Save       saves everything in the window.
-  Activity   what the bot has done, newest at the bottom. Notes like
-             "Click a name in the list first." show here too (no pop-ups).
+  !SLAP AND !DOT
+    !slap on / !dot on    the command works.
+    Works on admins       it can be used on admins too.
+    Tell the room         the message in the box is posted.
+                          {name} = who it was done to,
+                          {admin} = who typed it.
 
 
 GOOD TO KNOW
 ----------------------------------------------
-  - A cooldown dot stays on: if anybody takes it off early (even the
-    person themselves) the bot puts it back right away. Only somebody on
-    the Admins list taking it off ends the cooldown.
+  - A cooldown dot stays on: if anybody takes it off early, the bot puts
+    it back. Only somebody on the Admins list taking it off ends it.
   - Time up while they're out of the room: the dot comes off when they
     come back.
-  - If somebody dots SodaDaPimp, the bot takes it off straight away.
-  - Closing while cooldowns are running asks:
-      Yes = take their dots off now.  No = leave them dotted (when you
-      open the bot and connect again it carries on).  Cancel = don't close.
+  - The bot finds people by reading the names in the room's people list,
+    like you do. Keep that list showing. Paltalk may be behind other
+    windows.
+  - Closing while cooldowns are running asks: Yes = take their dots off
+    now. No = leave them dotted (it carries on next time). Cancel = don't
+    close.
   - The mic timer has its own !cooldown. If both are in the same room,
     switch the timer's off: Settings > Commands > !cooldown.
 
 FILES NEXT TO IT
-  cooldown_config.json     your settings, Admins list and Dot list
+  cooldown_config.json     your settings and lists
   cooldowns_running.json   the cooldowns still running
   logs\cooldown_log.txt    everything the bot did
